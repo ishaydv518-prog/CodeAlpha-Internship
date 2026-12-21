@@ -1,32 +1,44 @@
-# CodeAlpha-Internship
-Data Analytics Internship Offer Letter
+
 # CodeAlpha Data Analytics Internship
+## Netflix Data Analysis and Visualization
 
-## Project: Netflix Data Analysis
+### Project Overview
+This project is completed as part of the CodeAlpha Data Analytics Internship. It focuses on Exploratory Data Analysis (EDA) and Data Visualization using the Netflix dataset.
 
-### Tasks Completed
-- Task 2: Exploratory Data Analysis (EDA)
-- Task 3: Data Visualization
+### Task 2 - Exploratory Data Analysis (EDA)
+- Explored the Netflix dataset.
+- Examined dataset structure and data types.
+- Identified missing values and duplicates.
+- Analyzed trends and patterns.
+- Explored potential data issues.
 
-### Dataset
-Netflix Movies and TV Shows dataset.
+### Task 3 - Data Visualization
+- Created charts and graphs using Matplotlib and Seaborn.
+- Compared Movies and TV Shows.
+- Analyzed top content-producing countries.
+- Explored release year trends and content ratings.
+- Created a combined Netflix dashboard.
 
-### Tools & Technologies
+### Tools and Technologies
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
 
-### Key Insights
-- Movies are more common than TV Shows.
-- The United States has the highest content count.
-- Netflix content releases increased significantly in recent years.
-- TV-MA is the most common content rating.
-
-### Files
+### Project Files
 - Netflix_EDA_Visualization.ipynb
-- Netflix_EDA_Visualization.zip
+- Netflix_Dashboard.png
+- requirements.txt
+- Netflix dataset
 
-### Conclusion
-Analyzed Netflix content to identify trends, patterns, and insights using Python and data visualization techniques.
+### Learning Outcomes
+- Exploratory Data Analysis
+- Data Cleaning
+- Data Visualization
+- Trend Analysis
+- Dashboard Creation
+
+### Author
+Isha Yadav
